@@ -1,0 +1,5 @@
+examples/invalid-course/lesson.md:1:1: error OCL003 Missing evidence section.
+examples/invalid-course/lesson.md:1:1: warning OCL005 Missing references section.
+examples/invalid-course/lesson.md:3:1: error OCL004 Learning objectives section is empty.
+examples/invalid-course/lesson.md:5:1: warning OCL008 Practice section should use a list.
+examples/invalid-course/lesson.md:9:1: error OCL006 Local target does not exist: assets/missing-workbook.png

@@ -1,0 +1,21 @@
+name: Bug report
+description: Report an incorrect diagnostic or tool failure.
+body:
+  - type: textarea
+    id: example
+    attributes:
+      label: Minimal Markdown example
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected and actual result
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version and Python version
+    validations:
+      required: true

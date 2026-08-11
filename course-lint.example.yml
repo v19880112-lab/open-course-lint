@@ -1,0 +1,11 @@
+paths:
+  - lessons/**/*.md
+exclude:
+  - lessons/preface/**
+  - lessons/appendix/**
+headings:
+  evidence:
+    - 學習產出
+rules:
+  OCL005: error
+  OCL008: warning
